@@ -1,0 +1,18 @@
+{
+  "global": {
+    "smtp_server": "smtp.qq.com",
+    "smtp_port": 465,
+    "smtp_user": "your_email@qq.com",
+    "smtp_code": "your_smtp_auth_code",
+    "recv_emails": "recipient@example.com"
+  },
+  "tasks": [
+    {
+      "name": "示例任务",
+      "url": "https://example.com/news",
+      "cron": "*/30 * * * *",
+      "selector": ".news-list a",
+      "keyword": ""
+    }
+  ]
+}

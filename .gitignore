@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pyc
+
+# 配置文件
+config.json
+
+# 日志和历史
+history.json
+log.txt
+cron.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
